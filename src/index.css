@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #211414;
+    background-color: #FFF8EE;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .bg-hero-gradient {
+    background: radial-gradient(circle at 72% 45%, #B91C1C 0%, #8C0A13 42%, #5D070B 100%);
+  }
+
+  .bg-crimson-gradient {
+    background: linear-gradient(135deg, #990B15 0%, #650B0B 100%);
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #FFD23F 0%, #FFC107 50%, #F5A623 100%);
+  }
+
+  .text-gold-gradient {
+    background: linear-gradient(180deg, #FFE066 0%, #FFC107 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
