@@ -12,7 +12,7 @@ export default function About() {
     <>
       <PageMeta
         title="About Us | R. Career Classes Jabalpur"
-        description="Learn about R. Career Classes in Jabalpur, founder Mrs. Sangeeta Yadav (B.Ed. Gold Medalist, M.Sc. Mathematics, M.A. English), and our 18+ years of concept-focused teaching."
+        description="Learn about R. Career Classes in Jabalpur, founder Mrs. Sangeeta Yadav (B.Ed. Gold Medalist, M.Sc. Mathematics, M.A. English), and our 20+ years of concept-focused teaching."
       />
 
       {/* Page Header */}
@@ -36,7 +36,7 @@ export default function About() {
           <SectionHeading
             icon={GraduationCap}
             title="Founder & Lead Mentor"
-            subtitle="Dedicated academic leadership with 18+ years of classroom teaching experience"
+            subtitle="Dedicated academic leadership with 20+ years of classroom teaching experience"
           />
           <Mentor />
         </div>

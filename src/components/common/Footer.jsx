@@ -25,7 +25,7 @@ export default function Footer() {
             <p className="mt-4 text-sm text-white/80 leading-relaxed">
               Concept-focused coaching for Classes 6th to 12th in Jabalpur. Guided by{' '}
               <strong className="text-[#F5C451]">{institute.mentor.name}</strong> (B.Ed. Gold
-              Medalist) with 18+ years of teaching experience.
+              Medalist) with 20+ years of teaching experience.
             </p>
             <div className="mt-4 inline-flex items-center gap-2 text-xs font-medium bg-white/10 text-[#F5C451] px-3 py-1.5 rounded-full">
               <span>CBSE &amp; MP Board</span>

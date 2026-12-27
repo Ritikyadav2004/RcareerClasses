@@ -44,7 +44,7 @@ export default function AdmissionPage() {
               </div>
               <ul className="space-y-2.5 text-sm text-[#4A3B3B]">
                 {[
-                  '18+ years of teaching experience by Mrs. Sangeeta Yadav',
+                  '20+ years of teaching experience by Mrs. Sangeeta Yadav',
                   '3 Days Free Demo Classes before admission',
                   'All batches scheduled between 3:00 PM and 8:00 PM',
                   'Visit the coaching centre during 3:00 PM – 8:00 PM for admission',

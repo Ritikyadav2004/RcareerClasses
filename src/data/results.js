@@ -63,7 +63,7 @@ export const resultHighlightsBanner = [
     icon: 'users',
   },
   {
-    title: '18+ Years',
+    title: '20+ Years',
     subtitle: 'Dedicated teaching experience',
     icon: 'shield',
   },

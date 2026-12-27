@@ -95,11 +95,11 @@ export default function Hero() {
             transition={{ duration: 0.55, delay: 0.1 }}
             className="lg:col-span-6 relative flex items-center justify-center"
           >
-            {/* 18+ Years Golden Laurel Badge */}
+            {/* 20+ Years Golden Laurel Badge */}
             <div className="hidden sm:flex absolute -left-2 md:left-0 top-4 z-20 flex-col items-center justify-center w-28 h-28 rounded-full bg-gradient-to-b from-[#650B0B] to-[#3B0406] border-2 border-[#FFC107] shadow-gold text-center p-2">
               <Award className="w-5 h-5 text-[#FFC107] mb-0.5" />
               <span className="font-heading font-black text-xl leading-none text-[#FFC107]">
-                18+
+                20+
               </span>
               <span className="text-[10px] font-semibold text-white leading-tight mt-0.5">
                 Years of Teaching Excellence
@@ -117,9 +117,9 @@ export default function Hero() {
                 {/* Subtle crimson bottom vignette */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#4A0608]/75 via-transparent to-transparent pointer-events-none" />
 
-                {/* Mobile 18+ badge */}
+                {/* Mobile 20+ badge */}
                 <div className="sm:hidden absolute top-3 left-3 bg-[#4A0608]/90 border border-[#FFC107] rounded-full px-3 py-1 text-xs font-bold text-[#FFC107]">
-                  18+ Years Excellence
+                  20+ Years Excellence
                 </div>
 
                 {/* Concept, Practice, Revision, Results Overlay */}

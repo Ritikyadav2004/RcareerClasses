@@ -1,18 +1,16 @@
 import { useState } from 'react';
-import { Star, Quote, Play, X, User } from 'lucide-react';
+import { Star, Quote, User } from 'lucide-react';
 import PageMeta from '../components/common/PageMeta';
 import AdmissionBanner from '../components/home/AdmissionBanner';
 import { testimonials } from '../data/testimonials';
 
-const categories = ['All', 'Student', 'Parent', 'Video Reviews'];
+const categories = ['All', 'Student', 'Parent'];
 
 export default function ReviewsPage() {
   const [filter, setFilter] = useState('All');
-  const [activeVideo, setActiveVideo] = useState(null);
 
   const filtered = testimonials.filter((item) => {
     if (filter === 'All') return true;
-    if (filter === 'Video Reviews') return item.hasVideo;
     return item.role === filter;
   });
 
@@ -95,57 +93,11 @@ export default function ReviewsPage() {
                     <p className="text-sm text-[#4A3B3B] leading-relaxed">{item.quote}</p>
                   </div>
                 </div>
-
-                {item.hasVideo && (
-                  <div className="mt-4 pt-3 border-t border-[#EBD8C5]">
-                    <button
-                      type="button"
-                      onClick={() => setActiveVideo(item)}
-                      className="inline-flex items-center gap-2 text-xs font-heading font-bold text-[#990B15]"
-                    >
-                      <span className="w-6 h-6 rounded-full bg-[#FFC107] text-[#4A0608] flex items-center justify-center">
-                        <Play className="w-3 h-3 fill-current ml-0.5" />
-                      </span>
-                      <span>Watch Video Reaction (Sample)</span>
-                    </button>
-                  </div>
-                )}
               </article>
             ))}
           </div>
         </div>
       </section>
-
-      {activeVideo && (
-        <div
-          className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4"
-          role="dialog"
-          aria-modal="true"
-        >
-          <div className="bg-white rounded-2xl max-w-lg w-full p-6 border-2 border-[#FFC107] relative">
-            <button
-              type="button"
-              onClick={() => setActiveVideo(null)}
-              className="absolute top-4 right-4 p-1.5 rounded-full bg-[#650B0B]/10 text-[#650B0B]"
-              aria-label="Close video modal"
-            >
-              <X className="w-5 h-5" />
-            </button>
-            <h3 className="font-heading font-bold text-lg text-[#650B0B]">
-              {activeVideo.videoTitle || activeVideo.name}
-            </h3>
-            <div className="mt-4 rounded-xl bg-[#FFF8EE] border border-[#EBD8C5] p-6 text-center">
-              <Play className="w-10 h-10 text-[#990B15] mx-auto mb-2" />
-              <p className="text-sm font-medium text-[#211414]">
-                Student video review placeholder.
-              </p>
-              <p className="text-xs text-[#6B5C5C] mt-1">
-                Video playback will appear here once an official video is uploaded.
-              </p>
-            </div>
-          </div>
-        </div>
-      )}
 
       <AdmissionBanner />
     </>

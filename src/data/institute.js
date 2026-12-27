@@ -26,22 +26,22 @@ export const institute = {
   mentor: {
     name: 'Mrs. Sangeeta Yadav',
     title: 'Founder & Lead Teacher',
-    experience: '18+ Years of Teaching Experience',
+    experience: '20+ Years of Teaching Experience',
     qualifications: [
       { label: 'B.Ed. (Gold Medalist)', icon: 'award' },
       { label: 'M.Sc. Mathematics', icon: 'sigma' },
       { label: 'M.A. English', icon: 'book' },
-      { label: '18+ Years of Teaching Experience', icon: 'medal' },
+      { label: '20+ Years of Teaching Experience', icon: 'medal' },
     ],
     philosophy:
       'True academic excellence comes from conceptual clarity, disciplined practice, and personal mentorship. Every student can score higher when their fundamentals are strong.',
-    bio: 'Led by Mrs. Sangeeta Yadav (B.Ed. Gold Medalist, M.Sc. Mathematics, M.A. English), R. Career Classes brings 18 years of dedicated classroom teaching experience in Jabalpur, guiding students across CBSE and MP Board in both Hindi and English mediums.',
+    bio: 'Led by Mrs. Sangeeta Yadav (B.Ed. Gold Medalist, M.Sc. Mathematics, M.A. English), R. Career Classes brings 20+ years of dedicated classroom teaching experience in Jabalpur, guiding students across CBSE and MP Board in both Hindi and English mediums.',
     photoUrl: '/images/teacher.png', // Official portrait in public/images/teacher.png
   },
   trustHighlights: [
     {
       id: 'experience',
-      title: '18+ Years',
+      title: '20+ Years',
       subtitle: 'Teaching Experience',
       icon: 'award',
     },
