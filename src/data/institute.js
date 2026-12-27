@@ -36,7 +36,7 @@ export const institute = {
     philosophy:
       'True academic excellence comes from conceptual clarity, disciplined practice, and personal mentorship. Every student can score higher when their fundamentals are strong.',
     bio: 'Led by Mrs. Sangeeta Yadav (B.Ed. Gold Medalist, M.Sc. Mathematics, M.A. English), R. Career Classes brings 18 years of dedicated classroom teaching experience in Jabalpur, guiding students across CBSE and MP Board in both Hindi and English mediums.',
-    photoUrl: '', // Configurable: add verified portrait path when available
+    photoUrl: '/images/teacher.png', // Official portrait in public/images/teacher.png
   },
   trustHighlights: [
     {

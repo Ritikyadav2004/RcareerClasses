@@ -24,12 +24,16 @@ export default function Mentor() {
             <Award className="w-5 h-5 text-[#FFC107]" />
           </div>
 
-          <div className="w-44 h-52 sm:w-48 sm:h-56 rounded-2xl border-4 border-[#F5C451] bg-gradient-to-b from-[#FFF8EE] to-[#F7E5C8] shadow-md overflow-hidden flex flex-col items-center justify-center text-center p-4">
+          <div
+            className={`w-44 h-52 sm:w-48 sm:h-56 rounded-2xl border-4 border-[#F5C451] bg-gradient-to-b from-[#FFF8EE] to-[#F7E5C8] shadow-md overflow-hidden flex flex-col items-center justify-center text-center ${
+              mentor.photoUrl ? '' : 'p-4'
+            }`}
+          >
             {mentor.photoUrl ? (
               <img
                 src={mentor.photoUrl}
                 alt={`${mentor.name} – ${mentor.title}`}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-top"
               />
             ) : (
               <>
