@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import SectionHeading from '../common/SectionHeading';
@@ -6,6 +6,28 @@ import { faqs } from '../../data/faqs';
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState(0);
+
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.id = 'faq-jsonld';
+    script.text = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: f.answer,
+        },
+      })),
+    });
+    document.head.appendChild(script);
+    return () => {
+      script.remove();
+    };
+  }, []);
 
   return (
     <section className="py-12 sm:py-14 px-4 sm:px-6 lg:px-8 bg-white/70 border-t border-[#EBD8C5]">

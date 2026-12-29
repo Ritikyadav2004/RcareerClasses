@@ -6,11 +6,11 @@ export const institute = {
   locationShort: 'Jabalpur, MP',
   locationBadge: "Jabalpur's Trusted Coaching Institute",
   locationFull: 'Jabalpur, Madhya Pradesh, India',
-  addressNote: 'Exact street address & landmarks available on enquiry.',
+  addressNote: 'R. CAREER CLASSES, Jabalpur, Madhya Pradesh (see map on Contact page).',
   phoneDisplay: '+91 9343596661',
   phoneHref: 'tel:+919343596661',
   whatsappNumber: '919343596661',
-  email: '', // Configurable: add verified institute email when available
+  email: 'ritikyadav5000@gmail.com',
   timings:
     'All batches are scheduled from 3:00 PM to 8:00 PM. Students and parents can also visit the coaching centre between 3:00 PM and 8:00 PM for admission.',
   policies: {
@@ -18,7 +18,8 @@ export const institute = {
     feePayment: 'Advance monthly fee payment policy applies.',
     visitHours: 'Visit the coaching centre during 3:00 PM to 8:00 PM for enquiries & admission.',
   },
-  mapEmbedUrl: '', // Configurable: add Google Maps embed URL once exact address is finalized
+  mapEmbedUrl:
+    'https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d177958.78306251843!2d79.88430738134089!3d23.132511527907145!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3981ad503262f687%3A0xa8104230e4ef5262!2sR.CAREER%20CLASSES!5e0!3m2!1sen!2sin!4v1798535287061!5m2!1sen!2sin',
   classesRange: 'Classes 6th to 12th',
   boards: ['CBSE', 'MP Board'],
   mediums: ['Hindi Medium', 'English Medium'],

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Award, Users, ShieldCheck, ArrowRight, GraduationCap } from 'lucide-react';
+import { Award, Users, ShieldCheck, ArrowRight } from 'lucide-react';
 import { resultHighlightsBanner, results } from '../../data/results';
 
 const iconMap = {
@@ -54,18 +54,18 @@ export default function Achievements() {
             {/* Right Tilted Golden Ribbon */}
             <div className="lg:col-span-3 flex justify-center lg:justify-end">
               <div className="bg-gold-gradient text-[#4A0608] font-heading font-extrabold text-sm sm:text-base px-5 py-2.5 rounded-xl shadow-gold -rotate-2 text-center border border-white/40">
-                Proven Track Record
-                <span className="block text-xs font-bold">of Dedicated Mentorship!</span>
+                Board Toppers
+                <span className="block text-xs font-bold">R. Career Classes!</span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Sample Student Results Preview Row */}
+        {/* Three Board Toppers Row */}
         <div className="mt-6">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-            <p className="text-xs sm:text-sm font-medium text-[#6B5C5C]">
-              Sample result card layout (awaiting verified student scorecards from the institute):
+            <p className="text-sm font-heading font-bold text-[#650B0B]">
+              Board Toppers – R. Career Classes
             </p>
             <Link
               to="/results"
@@ -76,32 +76,29 @@ export default function Achievements() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {results.map((item) => (
               <div
                 key={item.id}
-                className="bg-white rounded-xl border border-[#EBD8C5] p-4 shadow-sm hover:border-[#FFC107] transition-all"
+                className="bg-white rounded-2xl border-2 border-[#EBD8C5] p-5 shadow-sm hover:border-[#FFC107] transition-all flex items-center gap-4"
               >
-                <div className="flex items-center justify-between gap-2 mb-2.5">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-bold bg-[#FFF3DF] text-[#990B15] border border-[#F5C451] px-2.5 py-0.5 rounded-full">
-                    Sample Format
+                <div className="w-20 h-20 rounded-full border-2 border-[#FFC107] overflow-hidden shrink-0 shadow-sm bg-[#650B0B]">
+                  <img
+                    src={item.photo}
+                    alt={`${item.studentName} – ${item.studentClass} (${item.score})`}
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <span className="inline-block text-[11px] font-bold bg-[#FFF3DF] text-[#990B15] border border-[#F5C451] px-2.5 py-0.5 rounded-full">
+                    {item.studentClass}
                   </span>
-                  <span className="text-xs font-semibold text-[#6B5C5C]">{item.board}</span>
-                </div>
-                <div className="flex items-center gap-3">
-                  <div className="w-11 h-11 rounded-full bg-crimson-gradient flex items-center justify-center shrink-0">
-                    <GraduationCap className="w-5 h-5 text-[#FFC107]" />
-                  </div>
-                  <div className="min-w-0">
-                    <h3 className="font-heading font-bold text-sm text-[#211414] truncate">
-                      {item.studentName}
-                    </h3>
-                    <p className="text-xs text-[#6B5C5C]">{item.studentClass}</p>
-                  </div>
-                </div>
-                <div className="mt-3 pt-2.5 border-t border-[#EBD8C5] flex items-center justify-between text-xs">
-                  <span className="font-semibold text-[#650B0B]">{item.subjectHighlight}</span>
-                  <span className="font-heading font-bold text-[#990B15]">{item.score}</span>
+                  <h3 className="font-heading font-extrabold text-base text-[#211414] mt-1 truncate">
+                    {item.studentName}
+                  </h3>
+                  <p className="font-heading font-black text-lg text-[#990B15] leading-tight mt-0.5">
+                    {item.score}
+                  </p>
                 </div>
               </div>
             ))}

@@ -1,4 +1,4 @@
-import { Phone, MessageCircle, MapPin, Clock } from 'lucide-react';
+import { Phone, MessageCircle, MapPin, Clock, Mail } from 'lucide-react';
 import PageMeta from '../components/common/PageMeta';
 import EnquiryForm from '../components/forms/EnquiryForm';
 import { institute } from '../data/institute';
@@ -49,6 +49,23 @@ export default function ContactPage() {
                   </a>
                 </div>
               </div>
+
+              {institute.email && (
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-[#FFF3DF] flex items-center justify-center shrink-0">
+                    <Mail className="w-5 h-5 text-[#990B15]" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-semibold text-[#6B5C5C]">Official Email</p>
+                    <a
+                      href={`mailto:${institute.email}`}
+                      className="font-heading font-bold text-sm text-[#650B0B] hover:underline break-all"
+                    >
+                      {institute.email}
+                    </a>
+                  </div>
+                </div>
+              )}
 
               <div className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-xl bg-[#FFF3DF] flex items-center justify-center shrink-0">
