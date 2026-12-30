@@ -16,7 +16,7 @@ export default function Testimonials() {
             What Our Students &amp; Parents Say
           </h2>
           <p className="text-xs text-[#6B5C5C] mt-0.5">
-            Sample review cards below — verified testimonials will be published upon confirmation.
+            Verified Google Maps reviews from our students.
           </p>
         </div>
         <Link
@@ -67,7 +67,7 @@ export default function Testimonials() {
                     </div>
                   </div>
                   <span className="text-[10px] font-bold uppercase tracking-wider bg-[#FFF8EE] text-[#990B15] border border-[#EBD8C5] px-2 py-0.5 rounded-full">
-                    Sample
+                    Google Review
                   </span>
                 </div>
 

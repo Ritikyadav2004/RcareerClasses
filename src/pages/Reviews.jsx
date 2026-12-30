@@ -30,8 +30,7 @@ export default function ReviewsPage() {
             Student &amp; Parent Reviews
           </h1>
           <p className="mt-3 text-sm sm:text-base text-white/85 max-w-2xl mx-auto">
-            Sample review layout below — verified student and parent testimonials will be published
-            once confirmed by the institute.
+            Verified Google Maps reviews from students of R. Career Classes, Jabalpur.
           </p>
         </div>
       </section>
@@ -84,7 +83,7 @@ export default function ReviewsPage() {
                       </div>
                     </div>
                     <span className="text-[10px] font-bold uppercase bg-[#FFF8EE] text-[#990B15] border border-[#EBD8C5] px-2.5 py-1 rounded-full">
-                      Sample
+                      Google Review
                     </span>
                   </div>
 

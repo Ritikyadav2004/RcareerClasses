@@ -1,43 +1,40 @@
-// Clearly labelled sample testimonials until verified student & parent reviews are provided.
+// Verified Google Maps reviews for R. Career Classes
 export const testimonials = [
   {
-    id: 'review-1',
-    isSample: true,
-    name: 'Sample Student Review',
+    id: 'gmap-1',
+    isSample: false,
+    name: 'Yu si Woung',
     role: 'Student',
-    classInfo: 'Class 12th (PCM) – Sample',
+    classInfo: 'Google Maps Review • Recent',
     rating: 5,
     quote:
-      'Sample review: Concepts in Mathematics and Physics are explained step by step, and regular tests help identify areas that need extra practice before board exams.',
+      "It's such an Amazing Experience here the faculty are very good, Solves Doubts on time give Time To each student's complete syllabus on time",
   },
   {
-    id: 'review-2',
-    isSample: true,
-    name: 'Sample Student Review',
+    id: 'gmap-2',
+    isSample: false,
+    name: 'Shree Sen',
     role: 'Student',
-    classInfo: 'Class 10th – Sample',
+    classInfo: 'Google Maps Review • 2 years ago',
     rating: 5,
-    quote:
-      'Sample review: Supportive classroom environment with dedicated doubt-clearing sessions and systematic revision for board preparation.',
+    quote: 'This was a good tuition for prepared your base so visit one time',
   },
   {
-    id: 'review-3',
-    isSample: true,
-    name: 'Sample Parent Feedback',
-    role: 'Parent',
-    classInfo: 'Parent of Class 11th Student – Sample',
+    id: 'gmap-3',
+    isSample: false,
+    name: 'Maahi Patel',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 2 years ago',
     rating: 5,
-    quote:
-      'Sample feedback: Personal attention and regular assessments help build confidence and consistent study habits.',
+    quote: 'Best teacher in area👌✨',
   },
   {
-    id: 'review-4',
-    isSample: true,
-    name: 'Sample Parent Feedback',
-    role: 'Parent',
-    classInfo: 'Parent of Class 8th Student – Sample',
+    id: 'gmap-4',
+    isSample: false,
+    name: 'Susi Susi',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 year ago',
     rating: 5,
-    quote:
-      'Sample feedback: Strong foundation-building in middle school makes the transition to Classes 9th and 10th much smoother.',
+    quote: 'Best teacher she teaches were will',
   },
 ];
