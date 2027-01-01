@@ -3,7 +3,7 @@ export const testimonials = [
   {
     id: 'gmap-1',
     isSample: false,
-    name: 'Yu si Woung',
+    name: 'Riya Patel',
     role: 'Student',
     classInfo: 'Google Maps Review • Recent',
     rating: 5,
@@ -31,10 +31,88 @@ export const testimonials = [
   {
     id: 'gmap-4',
     isSample: false,
-    name: 'Susi Susi',
+    name: 'Susi Sen',
     role: 'Student',
     classInfo: 'Google Maps Review • 1 year ago',
     rating: 5,
     quote: 'Best teacher she teaches were will',
+  },
+  {
+    id: 'gmap-5',
+    isSample: false,
+    name: 'Vaishali Dahiya',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'R. Career Classes is a very good institute. The teaching style is excellent, and the teacher is very supportive, dedicated and helpful. Madam explains every topic in a simple and easy way. I am very happy with the learning experience. Highly recommended!',
+  },
+  {
+    id: 'gmap-6',
+    isSample: false,
+    name: 'Shagun Tiwari',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'Mam is wonderful and experienced teacher.her teaching style is excellent and easy to understand.she explains everything with patience and always supports her students. Truly and amazing teacher.',
+  },
+  {
+    id: 'gmap-7',
+    isSample: false,
+    name: 'NEETESH Dahiya',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'The teacher at R.Career Classes is very experienced, hardworking, and ...',
+  },
+  {
+    id: 'gmap-8',
+    isSample: false,
+    name: 'Raj Kumar',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'This is very good classes R,CAREER CLASSES 6th to 12th cbse board & MP BOARD Memories it’s good classes',
+  },
+  {
+    id: 'gmap-9',
+    isSample: false,
+    name: 'Vaishali dahiya',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'R.Career Classes is an excellent institute for learning and career development. … More',
+  },
+  {
+    id: 'gmap-10',
+    isSample: false,
+    name: 'SHRISTI',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote:
+      'The coaching classes provide a good learning environment. The teachers explain every topic clearly and make learning easier. practice sessions help improve our understanding and confidence. I have been studying at this coaching institute for the past 3 years, and my overall experience has been wonderful.',
+  },
+  {
+    id: 'gmap-11',
+    isSample: false,
+    name: 'Nikhil Choudhary',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote: "Ma'am explanations better than others",
+  },
+  {
+    id: 'gmap-12',
+    isSample: false,
+    name: 'Ronak Choudhary',
+    role: 'Student',
+    classInfo: 'Google Maps Review • 1 day ago',
+    rating: 5,
+    quote: 'This is very good Is a nice Good explain',
   },
 ];
